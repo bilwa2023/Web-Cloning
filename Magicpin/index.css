@@ -1,0 +1,325 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#sec1{
+    height: 500px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-image: url('./Assets/blue\ bg.svg');
+    background-size: contain;
+    position: relative;
+}
+nav{
+    width: 85%;
+    height: 100px;
+    /* border: 2px solid red; */
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+}
+#logo{
+    width: 35%;
+    /* border: 2px solid yellow; */
+}
+#logo img{
+    height: 50px;
+}
+#nav ol{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+#nav{
+    width:65%;
+    /* border: 2px solid yellow; */
+    
+}
+#nav ol button{
+    height: 45px;
+    width: 120px;
+    background-color: #ef1c71;
+    border: none;
+    border-radius: 5px;
+    color: white;
+
+}
+
+#building{
+    height: 200px;
+    width: 100%;
+    /* border: 2px solid; */
+    background-image: url('./Assets/Buildings.svg');
+    background-size: 1200px;
+    position: absolute;
+    bottom: 0px;
+}
+#sec1 article>h1{
+    font-size: 37px;
+    color: white;
+}
+#sec1 font{
+    color: #ef1c71;
+}
+#sec1 aside{
+    display: flex;
+    gap: 0px;
+}
+#sec1 aside>input{
+    height: 50px;
+    width: 550px;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    border: none;
+    text-indent:30px ;
+    font-size: 16px;
+}
+#sec1 aside>button{
+    height: 50px;
+    width: 200px;
+    color: rgb(61, 61, 61);
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    background-color: white;
+    border-right: 1px solid rgb(61, 61, 61);
+    border: none;
+    border-right: 1px solid rgb(168, 168, 168);
+    padding: 2px;
+    font-size: 16px;
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#sec2{
+    display: flex;
+    gap: 50px;
+    position: absolute;
+    top: 430px;
+    
+}
+
+#sec2>div{
+    /* border: 2px solid red; */
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    
+    
+}
+#sec2>div>figcaption{
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    width:140px;
+}
+#sec2>div>#f{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/ONDC.webp');
+    background-size: cover;
+}
+#sec2>div>#f1{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/Dineout.webp');
+    background-size: cover;
+}#sec2>div>#f2{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/ride.webp');
+    background-size: cover;
+}#sec2>div>#f3{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/Fashion.webp');
+    background-size: cover;
+}#sec2>div>#f4{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/Electr.webp');
+    background-size: cover;
+}#sec2>div>#f5{
+    height: 110px;
+    width: 110px;
+    background-image: url('./Assets/Mirroe.webp');
+    background-size: cover;
+}
+
+#sec3{
+    width: 85%;
+    height: 600px;
+    /* border: 2px   solid ; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#sec3>h1{
+    font-size: 35px;
+
+
+}
+#sec3 font{
+    font-size: 35px;
+    color: #ef1c71;
+}
+#sec3 article{
+    display: flex;
+    /* border: 2px solid hotpink; */
+    height: 500px;
+    width: 100%;
+
+}
+
+
+#sec3 article>#d1{
+    height: 400px;
+    width: 50%;
+    border-right: 1px solid rgb(187, 187, 187);
+    background-image: url('./Assets/Earn\ magic.png');
+    background-size: 80%;
+    background-repeat: no-repeat;
+    /* border-right: 1px gray; */
+}
+#sec3 article>#d2{
+    height: 400px;
+    width: 50%;
+    background-size: cover;
+    background-image: url('./Assets/Save\ big.png');    
+    background-size: 80%;
+    background-repeat: no-repeat;
+    /* border: 2px solid;
+    border-left: 1px gray; */
+}  
+
+#sec4{
+    /* border: 2px solid red; */
+    width: 85%;
+    display: grid;
+    grid-template-columns:120px  120px 120px 120px 120px 120px 120px ;
+    column-gap: 60px;
+    row-gap: 30px;
+    }
+
+#sec4 .food{
+    /* border: 2px solid; */
+    width: 140px;
+    position: relative;
+}
+#sec4 .food>img{
+    height: 130px;
+    width: 120px;
+}
+#sec4 .food>button{
+    background-color: blue;
+    color: white;
+    width: 60%;
+    border-radius: 5px;
+    border: 0px;
+    position: absolute;
+    bottom: 0px;
+    left: 10px;
+}
+
+#sec5{
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: larger;
+}
+#sec5 div{
+    width: 600px;
+    height: 90px;
+    border: 2px solid rgb(234, 234, 234);
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+#sec5 div>img{
+    width: 70px;
+}
+.footer {
+    background: linear-gradient(135deg, #2A0E63, #3B0F7A);
+    color: white;
+    padding: 30px 50px;
+}
+
+.footer .categories {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer .categories a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer .categories a:first-child {
+    color: #FF3366;
+    font-weight: bold;
+}
+
+.footer .company-info {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.footer .footer-sections {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.footer .footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer .footer-section h3 {
+    color: #FF3366;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.footer .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer .footer-section ul li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+#fsec{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#fsec>section{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}

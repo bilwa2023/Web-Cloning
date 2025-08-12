@@ -1,0 +1,343 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+}
+nav img{
+    height: 64px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    /* border: 2px solid green; */
+    height: 85px;
+}
+nav section{
+    width: 88%;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+}
+nav aside{
+    list-style: none;
+    width: 79%;
+    height: 85px;
+    display: flex;
+    gap: 5%;
+    /* border: 2px solid; */
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+nav aside>div{
+    height:80px;
+    /* border: 2px solid yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 230px;
+    gap: 10%;
+    
+}
+#nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.taxi{
+    width: 60px;
+}
+
+
+
+
+main{
+    /* border: 2px solid; */
+    height: 515px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F3D44D;
+    /* background-color:  #fd7e14; */
+}
+main>#button{
+    display: flex;
+    justify-content: center;
+    gap: 3%;
+}
+main>#button>button{
+    border-radius: 30px;
+    height: 50px;
+    width: 250px;
+    border: none;
+    background-color: #F3D44D;
+    color: #5d5d5d;
+    font-size: 30px;
+    font-weight: 700;
+}
+#button>#b1{
+    /* border: none; */
+    background-color: #000000;
+    color: white;
+}
+#Location{
+    width: 75%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 2px solid; */
+    gap: 5%;
+}
+#Location h2{
+    color: #1b1b1b;
+    font-weight: 700;
+}
+#Location article{
+    width: 280px;
+    /* border: 2px solid; */
+}
+#Location article>input{
+    width: 98%;
+    border:none;
+    border-bottom: 2px solid #5d5d5d;
+    background-color: #F3D44D;
+    height: 44px;
+}
+
+#Location article>input::placeholder{
+    /* width: 500px; */
+    font-size: 20px;
+    /* line */
+}
+main #SEARCHCABS{
+    width: 454px;
+    height : 50px;
+    border: none;
+    border-radius : 50px;
+    background-color : black;
+    color : white;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    font-stretch:narrower;
+}
+main>h1{
+    font-size: 40px;
+}
+
+
+
+#sec2{
+    /* height: 700px; */
+    /* border: 2px solid green; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 19%;
+    /* border: 2px solid rebeccapurple; */
+    height: 450px;
+    width: 85%;
+}
+
+#buttons img{
+    height: 35px;
+    width: 130px;
+}
+#banner div{
+    /* border: 2px solid; */
+    width: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+#mob{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+#buttons{
+    /* height: 100px; */
+    /* width: 60%; */
+    display: flex;
+    justify-content: flex-start;
+    /* border: 2px solid red; */
+    gap: 10%;
+    align-items: center;
+}
+#smartphone{
+    height: 500px;
+    /* position: absolute;
+    top: 650px;
+    right: 200px; */
+}
+#banner h1{
+    font-size: 37px;
+    color: #282828;
+}
+
+#grid{
+    width: 100%;
+    /* border: 2px solid yellow; */
+    /* height: 900px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#grid h1{
+    font-size: 39px;
+    color: #282828;
+}
+#grid>div{
+    width: 83%;
+}
+#grid p{
+    font-size: 32px;
+    line-height: 50px;
+    color: #282828;
+    text-align: left;
+}
+#grid img{
+    height: 55px;
+}
+#grid>article{
+    /* width: %; */
+    display: grid;
+    grid-template-columns: 500px 500px 500px;
+    /* border: 2px solid greenyellow; */
+    justify-content: space-between  ;
+    align-content: center;
+}
+#grid>article>div{
+    width: 500px ;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7%;
+    border: 1px dotted;
+}
+#grid>article>div>p{
+    font-size: 28px;
+    line-height: 35px;
+}
+#sec3{
+    height: 750px;
+    width: 100%;
+    /* border: 2px solid rgb(0, 106, 255); */
+    /* display: flex; */
+}
+#sec3 aside{
+    height: 750px;
+    
+    /* width: 80%; */
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    /* gap: 20%; */
+    /* background-image: url('./Assets/airportBgLocationImg.png'); */
+    /* background-size: 100%;
+    background-size: cover; */
+    position: relative;
+}
+#sec3 #bg{
+    height: 748px;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+}
+#sec3 aside>div{
+    width: 80%;
+    /* border: 2px solid; */
+    position: absolute;
+    z-index: 3;
+}
+#sec3 aside>div>h1{
+    font-size: 40px;
+}
+#sec3 aside>div>p{
+    font-size: 45px;
+}
+#sec3 article{
+    /* border: 2px solid; */
+    width: 80%;
+    position: absolute;
+    bottom: 15%;
+    z-index: 10;
+    display: flex;
+    justify-content: flex-start;
+    /* gap: 2%; */
+}
+#sec3 article>img{
+    height: 280px;
+    width: 500px;
+}
+
+
+
+#sec4{
+    height: 250px;
+    display:flex ;
+    justify-content: center;
+
+}
+#sec4>div{
+    width: 85%;
+
+}
+#sec4>div>div>h1{
+    font-size: 35px;
+}
+#sec4>div>div+div>div h2{
+    font-size: 18px;
+}
+#sec4>div>div+div>div>div+div p{
+    font-size: 10px;
+}
+#chksec{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 100px;
+
+}
+#chksec>div{
+    line-height: 30px;
+}
+#chksec>div+div img{
+    height: 120px;
+    margin-right: 50px;
+}
+#bntloc{
+    display: flex;
+    justify-content: left;
+    gap: 50px;
+}
+
+#bntloc button{
+    background-color: #F2D34E;
+    color: black;
+    height: 40px;
+    width: 120px;
+    font-weight: bold;
+    border-radius: 150px;
+    border: none;
+}
